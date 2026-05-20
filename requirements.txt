@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+seaborn
+statsmodels
+akshare
+baostock
+tushare
+pyarrow
+openpyxl
+lxml
+requests
+jupyter
+nbconvert
